@@ -30,6 +30,28 @@ TaDaMoo is a harness for AI agents (chat, planner, cron jobs, skills, MCP, memor
 
 </details>
 
+<a href="https://github.com/nuspy/AI-Review"><img src="assets/card-AI-Review-v2.svg" alt="AI-Review: Pre-push quality gate: static analysis and LLM review that block a push, with proposed fixes tested in a throw-away copy first." width="100%"></a>
+
+<details>
+<summary><b>Details</b></summary>
+
+aigit is a quality gate between you and `git push`. A pre-push hook (and the commands `aigit push`, `commit` and `review`) runs deterministic checks and a model-based review on the code the push changes, blocks serious problems and writes a review document with Mermaid diagrams. Everything runs on your machine; code goes to a cloud model only with an explicit consent setting.
+
+**Main features**
+- Deterministic checks: Ruff and Bandit for Python, Gitleaks for secrets, and a dependency audit (OSV.dev, CISA KEV, EPSS) whose per-version result is saved and not repeated until it expires or you ask.
+- LLM review through llmswitch: triage of the static findings, review lenses (simplicity, security, architecture and design patterns) run per function or class, a skeptical judge pass, and the team's own rules from a `reviews.md` file that the model splits into separate sessions so a long list does not get diluted.
+- Fixes, possibly across several files, tried in a temporary copy (syntax, analyzers, your tests) before they are shown; written to the working tree only with `aigit fix apply`, never committed.
+- False positives, accepted risks and a baseline stay in the list greyed out and never block; every review exports to Markdown, HTML, PDF and SARIF.
+
+**Notable**
+- LLM findings are advisory by default and block only above a set confidence and severity; if the tool itself fails, the push is not blocked.
+- Secrets are stripped from prompts, sensitive files are never sent, and cloud models (CLI subscriptions included) need an explicit consent setting.
+- The README lists what is not built yet: the React GUI, Jira integration, generated tests and linters for languages other than Python. The model stage has been run against a simulated server, not yet a real model.
+
+**Stack:** Python, tree-sitter, SQLite, OSV.dev, Mermaid
+
+</details>
+
 <a href="https://github.com/nuspy/llmswitch"><img src="assets/card-llmswitch-v2.svg" alt="llmswitch: Python library that treats VRAM as a constraint: one local model at a time, plus a provider registry." width="100%"></a>
 
 <details>
