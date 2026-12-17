@@ -227,6 +227,7 @@ Deception Radar watches a person speaking and measures face, gaze, blinks, expre
 - Sources: video files, links (YouTube, Facebook reels, Instagram, TikTok), the webcam, any app window with only that app's sound (Teams, Zoom, WhatsApp), an Android app with a Share target, a browser extension for web meetings.
 - Whole claims, speaker-only face (voice only when the speaker is not in view), a visible-emotion label on the other people in view, a speaking context per claim (reading, speech, answer, unexpected question…) and leaks within a claim.
 - Outputs: a side-by-side video, a self-contained HTML page with a clickable transcript, a clips video; person profiles trained by your own 0–100 ratings.
+- Lip reading, inside the radar or on its own (also from the Android app): what the lips say beside what was heard, who is really speaking, people speaking off-mic, and transcripts of silent video.
 
 **Notable**
 - Every screen, page and exported frame carries the notice that the analysis is not evidence; LLMs (through llmswitch or an agent) only add notes outside the index.
