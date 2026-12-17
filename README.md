@@ -216,6 +216,26 @@ War Room is a web app where several CLI agents collaborate in a shared chat over
 
 <img src="assets/divider-media-v2.svg" alt="VOICE, VIDEO & MEDIA" width="100%">
 
+<a href="https://github.com/nuspy/deception-radar"><img src="assets/card-deception-radar-v2.svg" alt="deception-radar: Video and voice analysed together against each person's own baseline: face, gaze, micro-expressions, voice and rhythm, with a live console and reports. Not evidence." width="100%"></a>
+
+<details>
+<summary><b>Details</b></summary>
+
+Deception Radar watches a person speaking and measures face, gaze, blinks, expressions, micro-expressions, voice and speech rhythm against that person's own baseline. Its engine, Argus, flags the claims that depart from it, each with its reasons, on a live console with a face-mesh radar, and the index comes only from voice and expressions.
+
+**Main features**
+- Sources: video files, links (YouTube, Facebook reels, Instagram, TikTok), the webcam, any app window with only that app's sound (Teams, Zoom, WhatsApp), an Android app with a Share target, a browser extension for web meetings.
+- Whole claims, speaker-only face (voice only when the speaker is not in view), a visible-emotion label on the other people in view, a speaking context per claim (reading, speech, answer, unexpected question…) and leaks within a claim.
+- Outputs: a side-by-side video, a self-contained HTML page with a clickable transcript, a clips video; person profiles trained by your own 0–100 ratings.
+
+**Notable**
+- Every screen, page and exported frame carries the notice that the analysis is not evidence; LLMs (through llmswitch or an agent) only add notes outside the index.
+- The README states its limits: deception cues are weak and person-specific, no number shown is a measured probability, and rehearsed speakers show few cues.
+
+**Stack:** Python, FastAPI, MediaPipe, Whisper, WavLM, React + TypeScript, Flutter, C# / .NET
+
+</details>
+
 <a href="https://github.com/nuspy/callAPIcall"><img src="assets/card-callAPIcall-v2.svg" alt="callAPIcall: Windows voice and phone AI assistant: voice sessions, real calls, a video-call copilot and a lip-synced avatar." width="100%"></a>
 
 <details>
