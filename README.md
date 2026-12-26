@@ -1,5 +1,3 @@
-<p align="center"><img src="assets/banner.webp" width="100%" alt="Andrea Taini — local-first AI systems"></p>
-
 # Andrea Taini
 
 **Senior IT architect. I build local-first AI systems that run on your own machine — and the tools around them.**
