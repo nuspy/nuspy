@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/nuspy/tadamoo/master/docs/assets/readme/art/banner.webp" width="420" alt="Andrea Taini — local-first AI systems"></p>
+
 # Andrea Taini
 
 **Senior IT architect. I build local-first AI systems that run on your own machine — and the tools around them.**
