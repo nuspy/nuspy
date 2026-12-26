@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/nuspy/tadamoo/master/docs/assets/readme/art/banner.webp" width="420" alt="Andrea Taini — local-first AI systems"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/nuspy/tadamoo/master/docs/assets/readme/art/skill.webp" width="420" alt="Andrea Taini — local-first AI systems"></p>
 
 # Andrea Taini
 
