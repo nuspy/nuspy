@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/header-light.webp" width="100%" alt="Andrea Taini — local-first AI systems"></p>
+<p align="center"><img src="assets/cover-cherubini.webp" width="100%" alt="Andrea Taini — local-first AI systems"></p>
 
 # Andrea Taini
 
